@@ -39,16 +39,26 @@ func _add_textures_to_container(textures: Array[Texture2D]) -> void:
 		$ImagesContainer.call_deferred("add_child", texture_rect)
 
 func _show_next_image() -> void:
-	#_hide_previous_image()
+	_hide_previous_image()
 	if next_image_index >= $ImagesContainer.get_child_count():
 		_transition_out()
+		return
 	var texture_rect = $ImagesContainer.get_child(next_image_index)
 	tween = create_tween()
 	tween.tween_property(texture_rect, "modulate:a", 1.0, fade_in_time)
 	await tween.finished
 	next_image_index += 1
 	_wait_and_fade_out(texture_rect)
-	
+
+func _hide_previous_image() -> void:
+	if tween && tween.is_running():
+		tween.stop()
+	if $ImagesContainer.get_child_count() == 0:
+		return
+	var current_image = $ImagesContainer.get_child(next_image_index - 1)
+	if current_image:
+		current_image.modulate.a = 0.0
+
 func _wait_and_fade_out(texture_rect : TextureRect) -> void:
 	await get_tree().create_timer(visible_time, false).timeout
 	tween = create_tween()
