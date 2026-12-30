@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c3uw54loydmb1"
-path="res://.godot/imported/logo_256.png-be13313b3e51edf124bb49392477c7d6.ctex"
+uid="uid://dgkj3f6e88fpn"
+path="res://.godot/imported/logo.png-7bfc80837a7e08302292d1bbf741eebe.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/logo/logo_256.png"
-dest_files=["res://.godot/imported/logo_256.png-be13313b3e51edf124bb49392477c7d6.ctex"]
+source_file="res://assets/logos/pixel_punks/logo.png"
+dest_files=["res://.godot/imported/logo.png-7bfc80837a7e08302292d1bbf741eebe.ctex"]
 
 [params]
 

@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://c8fa8yfq1ohas"]
+
+[ext_resource type="Script" uid="uid://78wvahk2hs5k" path="res://scenes/opening/opening.gd" id="1_l1wh1"]
+[ext_resource type="Texture2D" uid="uid://boghfhavpkbw6" path="res://assets/logos/godot/logo_vertical_color_dark.png" id="2_ke3tw"]
+[ext_resource type="Texture2D" uid="uid://ujsdb7mdwap1" path="res://assets/logos/pixel_punks/logo_text.png" id="3_yhkvs"]
+
+[node name="Opening" type="Control" unique_id=386310431]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_l1wh1")
+images = Array[Texture2D]([ExtResource("2_ke3tw"), ExtResource("3_yhkvs")])
+
+[node name="ImagesContainer" type="MarginContainer" parent="." unique_id=771360592]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_top = 64
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 64

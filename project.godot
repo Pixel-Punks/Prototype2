@@ -11,16 +11,17 @@ config_version=5
 [application]
 
 config/name="Prototype2"
+run/main_scene="uid://c8fa8yfq1ohas"
 config/features=PackedStringArray("4.8", "Forward Plus")
 boot_splash/bg_color=Color(0.205489, 0.0217949, 0.311387, 1)
-boot_splash/stretch_mode=0
-boot_splash/image="uid://ujsdb7mdwap1"
+boot_splash/show_image=false
 config/icon="res://icon.svg"
 
 [display]
 
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+display_server/driver.linuxbsd="wayland"
 
 [gui]
 
